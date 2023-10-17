@@ -18,8 +18,9 @@ href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 
 
 
-14110151 | 0
+학번 | 점수
 -- | --
+14110151 | 0
 15130053 | 0
 17110106 | 10
 17130069 | 5
