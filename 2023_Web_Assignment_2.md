@@ -1,22 +1,8 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
+[웹프로그래밍 수업으로 돌아가기](https://github.com/dknife/2023Web)
 
-<head>
+## 과제 제출
 
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-</head>
-
-<body link="#0563C1" vlink="#954F72">
-
-
+### 과제 2
 
 학번 | 점수
 -- | --
@@ -54,8 +40,3 @@ href="file:///C:/Users/ADMINI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 23610080 | 5
 23610088 | 5
 
-
-
-</body>
-
-</html>
